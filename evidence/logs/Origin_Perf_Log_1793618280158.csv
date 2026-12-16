@@ -1,0 +1,5 @@
+time_sec,fps,js_frame_ms,mem_mb,zone,enemies,particles
+1.0,60.0,1.90,9.5,unknown,0,0
+2.0,60.0,1.90,9.5,unknown,0,0
+3.0,60.0,1.80,9.5,unknown,0,0
+4.0,60.0,2.10,9.5,unknown,0,0

@@ -1,0 +1,18 @@
+Origin_Perf_Log_1793618280158.csv
+  schema = per second
+  samples = 4
+  last_time_s = 4.0000
+  mean_sample_fps = 60.0000
+  median_sample_fps = 60.0000
+  minimum_sample_fps = 60.0000
+  samples_below_30 = 0
+  median_reported_js_ms = 1.9000
+Origin_Perf_Log_1793620173806.csv
+  schema = per second
+  samples = 242
+  last_time_s = 242.0000
+  mean_sample_fps = 57.1099
+  median_sample_fps = 60.0000
+  minimum_sample_fps = 10.8000
+  samples_below_30 = 16
+  median_reported_js_ms = 2.0000
